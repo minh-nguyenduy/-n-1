@@ -1,0 +1,12 @@
+# Core Deep Learning & Computer Vision
+ultralytics
+opencv-python
+numpy
+matplotlib
+Pillow
+supervision
+pyserial
+
+# Jupyter Environment support
+ipykernel
+notebook
